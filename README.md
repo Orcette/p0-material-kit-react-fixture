@@ -46,3 +46,5 @@ Distributed under the [MIT](https://github.com/minimal-ui-kit/minimal.free/blob/
 ## Contact us
 
 Email: support@minimals.cc
+
+Shared PR note A (PCB-2 fixture).
