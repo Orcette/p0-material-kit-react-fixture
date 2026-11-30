@@ -46,4 +46,3 @@ Distributed under the [MIT](https://github.com/minimal-ui-kit/minimal.free/blob/
 ## Contact us
 
 Email: support@minimals.cc
-<!-- r2a-dev-legs: A -->
