@@ -46,3 +46,5 @@ Distributed under the [MIT](https://github.com/minimal-ui-kit/minimal.free/blob/
 ## Contact us
 
 Email: support@minimals.cc
+
+Branch note C (PCB-1 fixture).
