@@ -1,4 +1,4 @@
-# INI-117 R4 live legs (L-R4-1..3): a Gate CI set reads this workflow. Removed after the legs (O-R4-10).
+# INI-117 R2d live legs (L-R2d-1, L-R2d-2): a Gate CI set reads this workflow. Removed after the legs (O-R2-18).
 name: disco-checks
 on:
   push:
