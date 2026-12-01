@@ -48,3 +48,5 @@ Distributed under the [MIT](https://github.com/minimal-ui-kit/minimal.free/blob/
 Email: support@minimals.cc
 
 Shared branch note A (PCB-3 fixture).
+
+Shared branch note B (PCB-3 fixture).
