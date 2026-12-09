@@ -46,3 +46,7 @@ Distributed under the [MIT](https://github.com/minimal-ui-kit/minimal.free/blob/
 ## Contact us
 
 Email: support@minimals.cc
+
+## Follow-up check
+
+This fixture proves that the chat follow-up after an Implement Plan run names its pull request.
